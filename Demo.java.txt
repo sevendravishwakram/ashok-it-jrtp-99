@@ -4,4 +4,7 @@ private int id;
 private String name;
 private int rank;
 private String address;
+
+public Student(){
+syso("Constructor added");
 }
