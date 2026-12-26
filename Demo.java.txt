@@ -1,4 +1,0 @@
-class java {
-  int I;
-  int j;
-}
